@@ -1,0 +1,12 @@
+{
+  "version": "7.7.0",
+  "notes": "English-only listening, one question \u2192 one answer, paused questions merged",
+  "mac": {
+    "url": "https://github.com/chandrayelchuri/ghost-panel-download/releases/download/v7.7.0/Ghost-Panel-mac-arm64.zip",
+    "sha256": "b4b088ac161a68759206328a077d6d9171f521ab58e869034e3be2aa64f32f3a"
+  },
+  "win": {
+    "url": "https://github.com/chandrayelchuri/ghost-panel-download/releases/download/v7.7.0/Ghost-Panel-Setup-windows.exe",
+    "sha256": "71b2dc01ff00492afdbe63cac4ed5bd4be19c7500fc6b3b707a7a1a317549e4d"
+  }
+}

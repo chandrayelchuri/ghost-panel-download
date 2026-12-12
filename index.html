@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost Panel — Download for Mac &amp; Windows</title>
+<meta name="description" content="Ghost Panel: floating call assistant windows with live captions, instant AI answers and call history. Download for Mac and Windows.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --bg: #0e1016; --card: #171a22; --line: #262a35; --txt: #e9ebf0; --dim: #9aa1ae; --blue: #0a84ff; --green: #30d158; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: -apple-system, "Segoe UI", Inter, Roboto, sans-serif; background: var(--bg); color: var(--txt); line-height: 1.55; }
+  a { color: inherit; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+  header { padding: 22px 0; display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  header img { width: 30px; height: 30px; }
+  header .v { margin-left: auto; font-weight: 500; color: var(--dim); font-size: 14px; }
+  .hero { text-align: center; padding: 56px 0 40px; }
+  .hero img { width: 112px; height: 112px; filter: drop-shadow(0 10px 30px rgba(0,0,0,.5)); }
+  .hero h1 { font-size: clamp(32px, 5vw, 50px); letter-spacing: -0.02em; margin: 18px 0 10px; }
+  .hero p { color: var(--dim); font-size: 18px; max-width: 640px; margin: 0 auto; }
+  .dl { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin: 32px 0 10px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 24px; border-radius: 14px; font-weight: 700; font-size: 16px; text-decoration: none; border: 1px solid var(--line); background: var(--card); transition: transform .12s, border-color .12s; }
+  .btn:hover { transform: translateY(-2px); border-color: var(--blue); }
+  .btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .btn small { display: block; font-weight: 500; font-size: 12px; opacity: .8; }
+  .note { color: var(--dim); font-size: 13px; text-align: center; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; margin: 40px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+  .card h3 { font-size: 16px; margin: 8px 0 6px; }
+  .card p { color: var(--dim); font-size: 14px; }
+  .card .e { font-size: 24px; }
+  h2 { font-size: 24px; margin: 46px 0 14px; }
+  ol { padding-left: 22px; color: var(--dim); } ol li { margin: 6px 0; } ol b { color: var(--txt); }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+  code { background: #0b0d12; border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 13px; }
+  footer { color: var(--dim); font-size: 13px; text-align: center; padding: 50px 0 40px; border-top: 1px solid var(--line); margin-top: 50px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="icon.png" alt="">Ghost Panel<span class="v" id="ver"></span></header>
+
+  <section class="hero">
+    <img src="icon.png" alt="Ghost Panel icon">
+    <h1>Ghost Panel</h1>
+    <p>Floating call-assistant windows for Teams, Zoom and Meet — live captions, instant AI answers, your documents as context, and a full history of every call.</p>
+    <div class="dl">
+      <a class="btn primary" id="macBtn" href="https://github.com/chandrayelchuri/ghost-panel-download/releases/latest/download/Ghost-Panel-mac-arm64.zip"> Download for Mac<small>Apple Silicon (M1 and newer)</small></a>
+      <a class="btn" id="winBtn" href="https://github.com/chandrayelchuri/ghost-panel-download/releases/latest/download/Ghost-Panel-Setup-windows.exe">⊞ Download for Windows<small>Windows 10 / 11 · 64-bit</small></a>
+    </div>
+    <p class="note">Free download · updates install automatically · you add your own OpenAI API key</p>
+  </section>
+
+  <div class="grid">
+    <div class="card"><div class="e">🎧</div><h3>Live captions</h3><p>The call is transcribed word by word in a one-line caption that fades away, so answers get the space.</p></div>
+    <div class="card"><div class="e">⚡</div><h3>Instant answers</h3><p>Questions from the other side are answered automatically — Short, Paragraph, Bullets, STAR or talking points, in simple or formal English.</p></div>
+    <div class="card"><div class="e">📎</div><h3>Your documents</h3><p>Add resumes, job descriptions and notes (PDF, Word, text). Pick which resume to use — answers follow it.</p></div>
+    <div class="card"><div class="e">🧠</div><h3>Pick your model</h3><p>Choose from the models your API key can use, with a built-in speed test that picks the fastest smart one.</p></div>
+    <div class="card"><div class="e">🗂</div><h3>Call history</h3><p>Every call is saved with its transcript and answers. Download any call as PDF or TXT.</p></div>
+    <div class="card"><div class="e">🪟</div><h3>Out of the way</h3><p>Floating, resizable windows with adjustable opacity and text size, a menu-bar / tray icon and keyboard shortcuts.</p></div>
+  </div>
+
+  <h2>Install</h2>
+  <div class="two">
+    <div class="card">
+      <h3> Mac</h3>
+      <ol>
+        <li>Download and open the <b>.zip</b> — you get <b>Ghost Panel.app</b>.</li>
+        <li>Drag it into your <b>Applications</b> folder.</li>
+        <li>First launch: <b>right-click → Open</b>, then <b>Open</b> (only needed once).<br>If macOS says it is "damaged", run <code>xattr -cr "/Applications/Ghost Panel.app"</code> in Terminal.</li>
+        <li>Look for the note icon in the menu bar. Allow microphone and screen &amp; system audio when asked.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>⊞ Windows</h3>
+      <ol>
+        <li>Download and run <b>Ghost-Panel-Setup-windows.exe</b>.</li>
+        <li>If SmartScreen appears: <b>More info → Run anyway</b>.</li>
+        <li>No admin needed — it adds Start Menu and desktop shortcuts.</li>
+        <li>Look for the note icon in the system tray (near the clock).</li>
+      </ol>
+    </div>
+  </div>
+
+  <h2>First steps</h2>
+  <ol>
+    <li>Open <b>⚙ Settings</b>, paste your OpenAI API key and click Save (it is stored encrypted on your computer).</li>
+    <li>In <b>📋 Call Setup</b> add the company, meeting details, documents and answer style.</li>
+    <li>Press <b>▶ Start call</b>. The Live Call window listens and answers; <b>⏹</b> ends the call and saves it to History.</li>
+  </ol>
+
+  <footer>Ghost Panel <span id="ver2"></span> · © 2026 Chandu · <a href="https://github.com/chandrayelchuri/ghost-panel-download/releases">All releases</a></footer>
+</div>
+<script>
+  fetch('latest.json', { cache: 'no-store' }).then((r) => r.json()).then((j) => {
+    document.getElementById('ver').textContent = 'v' + j.version;
+    document.getElementById('ver2').textContent = 'v' + j.version;
+  }).catch(() => {});
+  if (/Win/i.test(navigator.platform)) { document.getElementById('winBtn').classList.add('primary'); document.getElementById('macBtn').classList.remove('primary'); }
+</script>
+</body>
+</html>
