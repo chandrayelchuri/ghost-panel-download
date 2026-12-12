@@ -1,12 +1,16 @@
 {
-  "version": "7.7.0",
-  "notes": "English-only listening, one question \u2192 one answer, paused questions merged",
-  "mac": {
-    "url": "https://github.com/chandrayelchuri/ghost-panel-download/releases/download/v7.7.0/Ghost-Panel-mac-arm64.zip",
-    "sha256": "b4b088ac161a68759206328a077d6d9171f521ab58e869034e3be2aa64f32f3a"
+  "version": "7.8.0",
+  "notes": "English-only listening, one question \u2192 one answer, call history, resume picker",
+  "mac_dmg": {
+    "url": "https://chandrayelchuri.github.io/ghost-panel-download/downloads/Ghost-Panel-7.8.0-mac-arm64.dmg",
+    "sha256": "97a8e2d2ce00b19e7ec6e9f600601573f519aadecc05622acbe078307a87fa29"
   },
   "win": {
-    "url": "https://github.com/chandrayelchuri/ghost-panel-download/releases/download/v7.7.0/Ghost-Panel-Setup-windows.exe",
-    "sha256": "71b2dc01ff00492afdbe63cac4ed5bd4be19c7500fc6b3b707a7a1a317549e4d"
+    "url": "https://chandrayelchuri.github.io/ghost-panel-download/downloads/Ghost-Panel-7.8.0-Setup-windows.exe",
+    "sha256": "63196270644a72e296c354184078336f261e1e37de0a1ea53a3a884da8163567"
+  },
+  "downloads": {
+    "mac": "downloads/Ghost-Panel-7.8.0-mac-arm64.dmg",
+    "win": "downloads/Ghost-Panel-7.8.0-Setup-windows.exe"
   }
 }

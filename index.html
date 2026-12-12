@@ -46,8 +46,8 @@
     <h1>Ghost Panel</h1>
     <p>Floating call-assistant windows for Teams, Zoom and Meet — live captions, instant AI answers, your documents as context, and a full history of every call.</p>
     <div class="dl">
-      <a class="btn primary" id="macBtn" href="https://github.com/chandrayelchuri/ghost-panel-download/releases/latest/download/Ghost-Panel-mac-arm64.zip"> Download for Mac<small>Apple Silicon (M1 and newer)</small></a>
-      <a class="btn" id="winBtn" href="https://github.com/chandrayelchuri/ghost-panel-download/releases/latest/download/Ghost-Panel-Setup-windows.exe">⊞ Download for Windows<small>Windows 10 / 11 · 64-bit</small></a>
+      <a class="btn primary" id="macBtn" href="downloads/Ghost-Panel-7.8.0-mac-arm64.dmg"> Download for Mac<small>Apple Silicon (M1 and newer)</small></a>
+      <a class="btn" id="winBtn" href="downloads/Ghost-Panel-7.8.0-Setup-windows.exe">⊞ Download for Windows<small>Windows 10 / 11 · 64-bit</small></a>
     </div>
     <p class="note">Free download · updates install automatically · you add your own OpenAI API key</p>
   </section>
@@ -66,8 +66,8 @@
     <div class="card">
       <h3> Mac</h3>
       <ol>
-        <li>Download and open the <b>.zip</b> — you get <b>Ghost Panel.app</b>.</li>
-        <li>Drag it into your <b>Applications</b> folder.</li>
+        <li>Download and open <b>Ghost-Panel…mac-arm64.dmg</b>.</li>
+        <li>Drag <b>Ghost Panel</b> onto the <b>Applications</b> folder in that window.</li>
         <li>First launch: <b>right-click → Open</b>, then <b>Open</b> (only needed once).<br>If macOS says it is "damaged", run <code>xattr -cr "/Applications/Ghost Panel.app"</code> in Terminal.</li>
         <li>Look for the note icon in the menu bar. Allow microphone and screen &amp; system audio when asked.</li>
       </ol>
@@ -75,7 +75,7 @@
     <div class="card">
       <h3>⊞ Windows</h3>
       <ol>
-        <li>Download and run <b>Ghost-Panel-Setup-windows.exe</b>.</li>
+        <li>Download and run the <b>Setup-windows.exe</b> file.</li>
         <li>If SmartScreen appears: <b>More info → Run anyway</b>.</li>
         <li>No admin needed — it adds Start Menu and desktop shortcuts.</li>
         <li>Look for the note icon in the system tray (near the clock).</li>
@@ -90,12 +90,13 @@
     <li>Press <b>▶ Start call</b>. The Live Call window listens and answers; <b>⏹</b> ends the call and saves it to History.</li>
   </ol>
 
-  <footer>Ghost Panel <span id="ver2"></span> · © 2026 Chandu · <a href="https://github.com/chandrayelchuri/ghost-panel-download/releases">All releases</a></footer>
+  <footer>Ghost Panel <span id="ver2"></span> · © 2026 Chandu · <a href="https://github.com/chandrayelchuri/ghost-panel-download">GitHub</a></footer>
 </div>
 <script>
   fetch('latest.json', { cache: 'no-store' }).then((r) => r.json()).then((j) => {
     document.getElementById('ver').textContent = 'v' + j.version;
     document.getElementById('ver2').textContent = 'v' + j.version;
+    if (j.downloads) { document.getElementById('macBtn').href = j.downloads.mac; document.getElementById('winBtn').href = j.downloads.win; }
   }).catch(() => {});
   if (/Win/i.test(navigator.platform)) { document.getElementById('winBtn').classList.add('primary'); document.getElementById('macBtn').classList.remove('primary'); }
 </script>
