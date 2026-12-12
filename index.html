@@ -68,7 +68,7 @@
       <ol>
         <li>Download and open <b>Ghost-Panel…mac-arm64.dmg</b>.</li>
         <li>Drag <b>Ghost Panel</b> onto the <b>Applications</b> folder in that window.</li>
-        <li>First launch: <b>right-click → Open</b>, then <b>Open</b> (only needed once).<br>If macOS says it is "damaged", run <code>xattr -cr "/Applications/Ghost Panel.app"</code> in Terminal.</li>
+        <li>If macOS says <b>"Apple could not verify…"</b>: click <b>Done</b>, open <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b> next to Ghost Panel, then confirm with your password. Do this once for the .dmg and once for the app.<br>Quicker: in Terminal run <code>xattr -c ~/Downloads/Ghost-Panel-*.dmg</code> before opening the .dmg, and <code>xattr -cr "/Applications/Ghost Panel.app"</code> after installing.</li>
         <li>Look for the note icon in the menu bar. Allow microphone and screen &amp; system audio when asked.</li>
       </ol>
     </div>
