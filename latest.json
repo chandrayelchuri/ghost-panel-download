@@ -1,16 +1,16 @@
 {
-  "version": "7.8.1",
-  "notes": "Call History now refreshes live while a call is running \u2014 new answers and transcript lines appear instantly.",
+  "version": "7.8.2",
+  "notes": "Answers stay put until the interviewer asks a real question (music, small talk and echo are ignored). All Live controls in one top line, new icons, and a resize corner.",
   "mac_dmg": {
-    "url": "https://chandrayelchuri.github.io/ghost-panel-download/downloads/Ghost-Panel-7.8.1-mac-arm64.dmg",
-    "sha256": "d3790caf427918a31f13ca56bd6c700515b203afc35b5be5336cd06a84af905a"
+    "url": "https://chandrayelchuri.github.io/ghost-panel-download/downloads/Ghost-Panel-7.8.2-mac-arm64.dmg",
+    "sha256": "7949f4e90452920f9eb5fb6e51ca73abcf5627b14014d42d5b588cfecbca3be5"
   },
   "win": {
-    "url": "https://chandrayelchuri.github.io/ghost-panel-download/downloads/Ghost-Panel-7.8.1-Setup-windows.exe",
-    "sha256": "09619c641a14e0a1221cfe3a32df4f98268de467305188c33f0d3c1e625002a8"
+    "url": "https://chandrayelchuri.github.io/ghost-panel-download/downloads/Ghost-Panel-7.8.2-Setup-windows.exe",
+    "sha256": "8d843f040f18f9dd041647d5ab9ec32b5d9c9efeff1297e62828044dbc2ccdcf"
   },
   "downloads": {
-    "mac": "https://chandrayelchuri.github.io/ghost-panel-download/downloads/Ghost-Panel-7.8.1-mac-arm64.dmg",
-    "win": "https://chandrayelchuri.github.io/ghost-panel-download/downloads/Ghost-Panel-7.8.1-Setup-windows.exe"
+    "mac": "https://chandrayelchuri.github.io/ghost-panel-download/downloads/Ghost-Panel-7.8.2-mac-arm64.dmg",
+    "win": "https://chandrayelchuri.github.io/ghost-panel-download/downloads/Ghost-Panel-7.8.2-Setup-windows.exe"
   }
 }
